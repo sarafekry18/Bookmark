@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/bookmark.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+</head>
+
+<body>
+    <div class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-center">
+                <h1 class=" text-capitalize position-relative d-inline-block mb-5 ">Bookmarker</h1>
+            </div>
+
+
+            <div class="bookmark-body">
+                <div class="box">
+                    <div class="mark mt-3 py-3">
+                        
+                        <div class="d-flex justify-content-center">
+                            <h2 class="text-center mt-3 mb-4 d-inline-block m-auto"><i
+                                    class="fa-solid fa-bookmark me-2"></i>Bookmark your favorite
+                                sites<i class="fa-solid fa-bookmark ms-2"></i>
+                            </h2>
+                        </div>
+                            <div>
+
+                                <label for="webSiteNameInput" class="mb-2 fw-semibold"> <i
+                                        class="fa-solid fa-book-bookmark me-2"></i> Site
+                                    Name</label>
+                                <div class="input-group mb-3">
+
+                                    <input type="text" id="webSiteNameInput" class="form-control"
+                                        placeholder="Bookmark Name" aria-label="Username"
+                                        aria-describedby="basic-addon1">
+                                </div>
+
+                                <label for="webSiteUrlInput" class="mb-2 fw-semibold"> <i
+                                        class="fa-solid fa-link me-2"></i>
+                                    Site URL</label>
+                                <div class="input-group mb-3">
+                                    <input type="text" id="webSiteUrlInput" class="form-control"
+                                        placeholder="Website URL" aria-label="Username" aria-describedby="basic-addon1">
+                                </div>
+
+                                <div class="d-flex justify-content-center mb-3">
+                                    <button class="bn border-0 rounded-2 text-white"
+                                        onclick="addWebsite()">Submit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <table class="bg-white table  mt-4">
+                    <thead>
+                        <tr>
+                            <th class="text-center">Index</th>
+                            <th class="text-center">Website Name</th>
+                            <th class="text-center">Visit</th>
+                            <th class="text-center">Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+
+                    </tbody>
+                </table>
+            </div>
+            <a target="_blank"></a>
+        </div>
+        <script src="bootstrap/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+</body>
+
+</html>
